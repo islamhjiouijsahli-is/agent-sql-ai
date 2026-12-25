@@ -1,6 +1,6 @@
 Agent SQL - Groupe 10
-Zakaria Oulad Ben Brahim (SMI0031/24)
 Islam Hjiouij Sahli (SMI0041/24)
+Zakaria Oulad Ben Brahim (SMI0031/24)
 
 Notre projet permet de poser des questions en français sur une base SQLite
 contenant des données fictives de cybersécurité.

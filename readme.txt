@@ -9,10 +9,11 @@ Installation (Python 3.9+)
 1. Télécharger le dépôt et ouvrir un terminal dans le dossier.
 2. python -m venv venv
 3. Windows cmd : venv\Scripts\activate
-   PowerShell : 1)  Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-                2) .\venv\Scripts\Activate.ps1
+   PowerShell : .\venv\Scripts\Activate.ps1
    Linux : source venv/bin/activate
 4. python -m pip install -r requirements.txt
+5. La base cyber.db est fournie. Pour la recréer : python create_db.py
+   Attention, cette commande remplace les données de démonstration.
 
 Financement et accès à l'API
 Dans le cadre de ce projet, notre groupe utilise sa propre clé API OpenAI
